@@ -115,6 +115,8 @@ A MERN-based healthcare management platform designed to bring patient, reception
 
 **Tech:** React.js • Tailwind CSS • Node.js • Express.js • MongoDB • Mongoose • Cloudinary
 
+🌐 [Live Demo](https://clinic-connect-nu.vercel.app)
+
 🔗 [View Repository](https://github.com/Atharvharde01/ClinicConnect)
 
 ---
@@ -124,6 +126,8 @@ A MERN-based healthcare management platform designed to bring patient, reception
 A full-stack, Airbnb-inspired web application where users can discover and search listings, create and manage their own listings, upload images, and leave reviews. The project applies MVC structure, authentication and authorization, server-side validation, and session-based login.
 
 **Tech:** Node.js • Express.js • MongoDB Atlas • Mongoose • EJS • Bootstrap • Passport.js • Cloudinary
+
+🌐 [Live Demo](https://wanderlust-project-t3z7.onrender.com/listings)
 
 🔗 [View Repository](https://github.com/Atharvharde01/Wanderlust_project)
 
