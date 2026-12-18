@@ -97,6 +97,18 @@ I enjoy turning ideas into functional web applications and learning by working t
 
 ## 🚀 Featured Projects
 
+### 📈 NIVORA — Simulated Stock Trading Platform
+
+NIVORA is a full-stack simulated stock trading and portfolio management platform inspired by modern brokerage applications. It allows users to explore market instruments, view interactive charts, manage watchlists, and practise virtual BUY and SELL orders using a simulated trading account. It also provides order history, executed trades, holdings, positions, and portfolio performance tracking. The platform uses passwordless email OTP authentication and a modular backend architecture.
+
+**Tech:** React.js • TypeScript • Node.js • Express.js • MongoDB Atlas • Mongoose • JWT • REST APIs
+
+🌐 [Live Demo](https://nivora-lilac.vercel.app)
+
+🔗 [View Repository](https://github.com/Atharvharde01/Nivora)
+
+---
+
 ### 🏥 ClinicConnect — Clinic & Hospital Management System
 
 A MERN-based healthcare management platform designed to bring patient, receptionist, doctor, and pharmacy workflows into one system. It is being developed to support appointment scheduling, doctor availability, patient records, consultations, prescriptions, medical reports, and role-based dashboards.
