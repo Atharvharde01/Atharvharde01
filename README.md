@@ -133,6 +133,37 @@ A full-stack, Airbnb-inspired web application where users can discover and searc
 
 ---
 
+### 🚨 IncidentDesk — Cloud Incident Management System
+
+IncidentDesk is a MERN Stack Cloud Incident Management System built to help software teams report, assign, track, investigate, and resolve application and infrastructure incidents through a shared workspace.
+
+**Key Features:**
+- JWT Authentication and Password Recovery
+- Incident Reporting and Management
+- Severity and Environment Classification
+- Developer Assignment and Ownership
+- Incident Lifecycle: `Open → Investigating → Resolved → Closed`
+- Search, Filtering, Sorting, and Pagination
+- Dashboard Analytics and Incident Statistics
+- Responsive React Interface
+
+**Tech Stack:**
+- **Frontend:** React • Vite • JavaScript • React Router • Axios • Bootstrap • Custom CSS • Motion • Recharts
+- **Backend:** Node.js • Express.js • JavaScript ES Modules
+- **Database:** MongoDB Atlas • Mongoose
+- **Security:** JWT • bcryptjs • Helmet • CORS • Express Validator • Express Rate Limit
+- **Email:** Resend HTTPS API
+- **Deployment:** Vercel • Render
+- **Testing & Quality:** Vitest • Supertest • React Testing Library • ESLint • Prettier
+
+🌐 [Live Application](https://incident-desk-azure.vercel.app/)
+
+⚙️ [Backend API](https://incidentdesk-eliz.onrender.com)
+
+🔗 [View Repository](https://github.com/Atharvharde01/IncidentDesk)
+
+---
+
 ## 🎯 Current Focus
 
 - Building and improving full-stack web applications with the MERN stack
